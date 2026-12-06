@@ -2151,3 +2151,6 @@ button {
   background: var(--tint); color: #fff;
   font-weight: 800; font-size: 1.25rem;
 }
+
+.gallery-more { display: block; margin: 1.5rem auto 0; }
+.gallery-more[hidden] { display: none; }

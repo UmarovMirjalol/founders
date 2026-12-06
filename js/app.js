@@ -274,15 +274,34 @@ class App {
         return;
       }
 
-      filtered.forEach(photo => {
+      const LIMIT = 12;
+      const showAll = this.galleryExpanded || filtered.length <= LIMIT;
+      (showAll ? filtered : filtered.slice(0, LIMIT)).forEach(photo => {
         const item = document.createElement('div');
         item.className = 'gallery-item';
-        item.innerHTML = `
-          <img src="${photo.image}" alt="Founders Community event" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80'">
-        `;
+        const img = document.createElement('img');
+        img.src = photo.image;
+        img.alt = 'Founders Community event';
+        img.loading = 'lazy';
+        img.onerror = () => item.remove();
+        item.appendChild(img);
         item.addEventListener('click', () => openPhotoModal(photo));
         grid.appendChild(item);
       });
+
+      let more = document.getElementById('gallery-more');
+      if (!more) {
+        more = document.createElement('button');
+        more.id = 'gallery-more';
+        more.className = 'btn btn-secondary btn-lg gallery-more';
+        more.addEventListener('click', () => {
+          this.galleryExpanded = true;
+          renderPhotos(this.currentGalleryFilter);
+        });
+        grid.insertAdjacentElement('afterend', more);
+      }
+      more.textContent = `Show all ${filtered.length} photos`;
+      more.hidden = showAll;
     };
 
     if (filterContainer) {
