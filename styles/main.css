@@ -1897,37 +1897,34 @@ button {
 }
 
 
-/* Uzbekistan Chapter: flag accents */
-.header::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 3px;
-  background: linear-gradient(to right, #0099B5 0 33.3%, #FFFFFF 33.3% 66.6%, #1EB53A 66.6% 100%);
-}
-.uz-flag {
-  display: inline-block;
-  vertical-align: middle;
-  border-radius: 2px;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
-}
-.brand-subtitle-nav {
-  display: inline-flex;
+/* Chapters (Uzbekistan, Kazakhstan, ...) */
+.chapter-head {
+  display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  margin-bottom: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
 }
-.chapter-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.35rem 0.8rem 0.35rem 0.4rem;
-  border: 1px solid var(--border-subtle);
-  border-radius: 999px;
-  background: #fff;
+.chapter-flag {
+  width: 56px;
+  height: 28px;
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+.chapter-kicker {
+  display: block;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.06em;
+  font-size: 0.625rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+.chapter-title {
+  margin: 0.15rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--text-primary);
 }
-.chapter-badge .uz-flag { border-radius: 3px; width: 32px; height: 16px; }
-@media (max-width: 768px) { .brand-subtitle-nav .chapter-text { display: none; } }
