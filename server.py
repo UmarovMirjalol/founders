@@ -605,6 +605,37 @@ def save_admin_gallery(payload: Dict[str, Any], username: str = Depends(verify_t
     return {"status": "saved", "gallery": data["gallery"]}
 
 # --- Public API Endpoint ---
+
+# ---------------------------------------------------------------------------
+# Join applications -> Telegram bot (set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID)
+# ---------------------------------------------------------------------------
+class JoinApplication(BaseModel):
+    name: str
+    email: str
+    telegram: str = ""
+    role: str = ""
+    location: str = ""
+    startup: str = ""
+    notes: str = ""
+
+@app.post("/api/apply")
+async def submit_application(appl: JoinApplication):
+    import urllib.request, urllib.parse
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        raise HTTPException(status_code=503, detail="Applications inbox is not configured")
+    fields = [("Name", appl.name), ("Email", appl.email), ("Telegram", appl.telegram),
+              ("Role", appl.role), ("Region", appl.location), ("Startup", appl.startup),
+              ("About", appl.notes)]
+    text = "New application\n\n" + "\n".join(f"{k}: {v.strip()[:1000]}" for k, v in fields if v and v.strip())
+    data = urllib.parse.urlencode({"chat_id": chat_id, "text": text}).encode()
+    try:
+        urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data=data, timeout=10)
+    except Exception:
+        raise HTTPException(status_code=502, detail="Could not deliver application")
+    return {"ok": True}
+
 @app.get("/api/public/data")
 def get_public_data():
     return load_community_json()

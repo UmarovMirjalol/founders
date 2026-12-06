@@ -352,13 +352,27 @@ class App {
         submitBtn.disabled = true;
         submitBtn.textContent = 'Submitting...';
 
-        setTimeout(() => {
-          submitBtn.disabled = false;
-          submitBtn.textContent = originalText;
-          form.reset();
-          closeModal();
-          alert('Thank you! Your application has been submitted to Founders Community.');
-        }, 500);
+        const val = (id) => (document.getElementById(id)?.value || '').trim();
+        const payload = {
+          name: val('join-name'), email: val('join-email'), telegram: val('join-telegram'),
+          role: val('join-role'), location: val('join-location'), startup: val('join-startup'), notes: val('join-notes')
+        };
+        fetch('/api/apply', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+          .then((r) => {
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            form.reset();
+            closeModal();
+            alert('Thank you! Your application was sent. We will reach out on Telegram or email.');
+          })
+          .catch(() => {
+            if (confirm('Sorry, we could not send your application right now. Open our Telegram to message us directly?')) {
+              window.open('https://t.me/founderscommunity1', '_blank', 'noopener');
+            }
+          })
+          .finally(() => {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          });
       });
     }
   }
