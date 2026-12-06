@@ -120,7 +120,7 @@
           <li><a href="/staff">Staff &amp; Team</a></li>
           <li><a href="#what-we-do">What We Do</a></li>
           <li><a href="#ecosystem">Ecosystem</a></li>
-          <li><a href="#numbers">Numbers</a></li>
+          
           
         </ul>
       </nav>
@@ -154,7 +154,7 @@
       <li><a href="/staff" style="color: var(--accent-primary); font-weight: 700;">Staff &amp; Team &rarr;</a></li>
       <li><a href="#what-we-do">What We Do</a></li>
       <li><a href="#ecosystem">Ecosystem</a></li>
-      <li><a href="#numbers">Numbers</a></li>
+      
       
       <li><a href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer" style="color: #2AABEE; display: inline-flex; align-items: center; gap: 0.5rem;">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -175,7 +175,7 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <h1 class="hero-headline">Founders Community Uzbekistan</h1>
-          <p class="hero-lede">1,500+ founders, students and builders in all 12 regions. We run pitch days, workshops, regional meetups and an accelerator where 120 teams built an MVP and 50 launched.</p>
+          <p class="hero-lede">A community of founders, students and builders across all 12 regions of Uzbekistan. We run pitch days, workshops, regional meetups and an accelerator.</p>
           <div class="hero-ctas">
             <button class="btn btn-primary btn-lg trigger-join-modal" id="hero-join-cta">Join the Community</button>
             <a href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg" style="display: inline-flex; align-items: center; gap: 0.5rem;" title="Join Founders Telegram Community">
@@ -192,6 +192,16 @@
           <img src="assets/gallery/founders-certificates.jpg" alt="Founders receiving certificates" width="1024" height="768" loading="lazy">
         </div>
       </div>
+      <div class="container">
+        <dl class="hero-stats">
+          <div><dt>founders</dt><dd>1,500+</dd></div>
+          <div><dt>regions</dt><dd>12</dd></div>
+          <div><dt>teams built an MVP</dt><dd>120</dd></div>
+          <div><dt>startups launched</dt><dd>50</dd></div>
+          <div><dt>team members</dt><dd>100+</dd></div>
+          <div><dt>partners</dt><dd>8+</dd></div>
+        </dl>
+      </div>
     </section>
 
     <section class="gallery-section" id="archive">
@@ -203,12 +213,15 @@
           </p>
         </div>
 
-        <div class="chapter-head reveal">
-          <img src="assets/uz-flag.svg" alt="Flag of Uzbekistan" class="chapter-flag" width="56" height="28">
-          <div>
-            
-            <h3 class="chapter-title">Uzbekistan Chapter</h3>
-          </div>
+        <div class="chapter-tabs" role="tablist" aria-label="Chapters">
+          <button class="chapter-tab is-active" role="tab" aria-selected="true">
+            <img src="assets/uz-flag.svg" alt="" width="36" height="18">
+            <span><strong>Uzbekistan Chapter</strong><small>Active</small></span>
+          </button>
+          <button class="chapter-tab" role="tab" aria-selected="false" disabled>
+            <img src="assets/kz-flag.svg" alt="" width="36" height="18">
+            <span><strong>Kazakhstan Chapter</strong><small>Coming soon</small></span>
+          </button>
         </div>
 
         <div class="gallery-filter-bar" id="gallery-filter-bar">
@@ -383,62 +396,23 @@
     </section>
 
     <!-- 6. COMMUNITY NUMBERS -->
-    <section class="numbers-section" id="numbers">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title" style="color: #FFFFFF;">In numbers</h2>
-        </div>
 
-        <div class="numbers-grid">
-          <div class="number-item reveal">
-            <div class="number-val">1,500+</div>
-            <div class="number-label">Founders connected</div>
-            <div class="number-sub">Reached in 12 Uzbek regions</div>
-          </div>
-
-          <div class="number-item reveal reveal-delay-1">
-            <div class="number-val">100+</div>
-            <div class="number-label">Team members</div>
-            <div class="number-sub">Grew team nationwide</div>
-          </div>
-
-          <div class="number-item reveal reveal-delay-2">
-            <div class="number-val">120</div>
-            <div class="number-label">Teams to MVP</div>
-            <div class="number-sub">Accelerator cohort</div>
-          </div>
-
-          <div class="number-item reveal reveal-delay-3">
-            <div class="number-val">50</div>
-            <div class="number-label">To launch</div>
-            <div class="number-sub">Startups actively launched</div>
-          </div>
-
-          <div class="number-item reveal reveal-delay-4">
-            <div class="number-val">8+</div>
-            <div class="number-label">Ecosystem partners</div>
-            <div class="number-sub">incl. Silk Road Forum (6K+)</div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- 7. DOCUMENTARY ARCHIVE -->
 
 
     <!-- 8. FINAL CTA -->
     <section class="cta-section" id="join">
-      <div class="container">
-        <div class="cta-wrap">
-          
-          <h2 class="cta-quote reveal">
-            Join the community
-          </h2>
-          <div class="reveal reveal-delay-2">
-            <button class="btn btn-primary btn-lg trigger-join-modal">
-              Join Founders Community
-            </button>
-          </div>
+      <div class="container cta-split">
+        <div>
+          <h2 class="section-title">Join the community</h2>
+          <p class="cta-text">Open to founders, students and operators in any region. Tell us what you are building and we will connect you with your regional chapter.</p>
+          <button class="btn btn-primary btn-lg trigger-join-modal">Apply to join</button>
+        </div>
+        <div>
+          <h2 class="section-title">Start a chapter</h2>
+          <p class="cta-text">Kazakhstan is next. Want to run Founders Community in your city or country? Message us on Telegram.</p>
+          <a class="btn btn-secondary btn-lg" href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer">Message on Telegram</a>
         </div>
       </div>
     </section>
