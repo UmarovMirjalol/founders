@@ -2131,3 +2131,23 @@ button {
 }
 .finalist-name { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; overflow-wrap: anywhere; }
 .finalist-tag { font-size: 0.875rem; color: var(--orange); font-weight: 500; }
+
+/* Beauty pass */
+.hero-photos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 3fr 2fr; aspect-ratio: 5 / 4; }
+.hero-photos .hp-main { grid-column: 1 / -1; grid-row: auto; }
+.hero-photos img { border-radius: 12px; }
+@media (min-width: 761px) {
+  #gallery-grid .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+}
+.gallery-item { border-radius: 10px; overflow: hidden; }
+.gallery-item img { transition: transform 0.4s ease; }
+.gallery-item:hover img { transform: scale(1.03); }
+@media (prefers-reduced-motion: reduce) { .gallery-item img { transition: none; } }
+.finalist { gap: 0.6rem; padding: 1.25rem 1.25rem 1.4rem; border-top-width: 1px; }
+.finalist-badge {
+  width: 44px; height: 44px;
+  border-radius: 10px;
+  display: grid; place-items: center;
+  background: var(--tint); color: #fff;
+  font-weight: 800; font-size: 1.25rem;
+}
