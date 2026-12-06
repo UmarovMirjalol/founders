@@ -2060,3 +2060,12 @@ button {
 .cta-split .section-title { font-size: clamp(1.5rem, 2.6vw, 2rem); margin: 0 0 0.75rem; }
 .cta-text { font-size: 1.0625rem; line-height: 1.6; color: var(--text-secondary); max-width: 32rem; margin: 0 0 1.5rem; }
 @media (max-width: 700px) { .cta-split { grid-template-columns: minmax(0, 1fr); } }
+
+/* New logo: tile-star mark + wordmark */
+.brand-link { display: inline-flex; align-items: center; gap: 0.5rem; }
+.brand-mark { width: 28px; height: 28px; display: block; flex-shrink: 0; }
+.brand-name { font-size: 1.125rem; font-weight: 700; letter-spacing: -0.02em; color: var(--text-main); }
+.brand-subtitle-nav { padding-left: 0.5rem; border-left: 1px solid var(--border-regular); margin-left: 0.125rem; }
+.footer-wordmark { display: flex; align-items: center; gap: 0.75rem; }
+.footer-mark { width: 44px; height: 44px; display: block; }
+.footer-name { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.03em; color: #fff; }
