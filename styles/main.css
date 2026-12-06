@@ -1913,14 +1913,6 @@ button {
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.08);
   flex-shrink: 0;
 }
-.chapter-kicker {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-tertiary);
-}
 .chapter-title {
   margin: 0.15rem 0 0;
   font-size: 1.5rem;
@@ -1928,3 +1920,70 @@ button {
   letter-spacing: -0.01em;
   color: var(--text-primary);
 }
+
+/* ---- Cleanup pass: plain white ground, one sans face, real photos first ---- */
+:root {
+  --bg-canvas: #FFFFFF;
+  --bg-subtle: #F5F5F4;
+  --font-editorial: var(--font-sans);
+}
+.js .reveal { opacity: 1; transform: none; transition: none; }
+.marquee-section, .hero-stat-card { display: none; }
+
+.hero-section { padding: clamp(2rem, 5vw, 4rem) 0 clamp(2.5rem, 5vw, 4.5rem); }
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+}
+.hero-copy { min-width: 0; }
+.hero-headline {
+  font-size: clamp(2.25rem, 4.6vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.25rem;
+}
+.hero-lede {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  max-width: 34rem;
+  margin: 0 0 1.75rem;
+}
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.hero-photos {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  grid-template-rows: 1fr 1fr;
+  gap: 0.75rem;
+  aspect-ratio: 4 / 3;
+}
+.hero-photos img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  min-height: 0;
+}
+.hero-photos .hp-main { grid-row: span 2; }
+
+.cta-quote {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.gallery-item, .partner-card, .hero-photos img { box-shadow: none; }
+
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-photos { aspect-ratio: 3 / 2; }
+}
+
+:root { --font-mono: var(--font-sans); }
+@media (max-width: 600px) {
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 0.5rem; }
+}
+.header { background: rgba(255, 255, 255, 0.95); }
+@media (max-width: 768px) { .header .btn-secondary { display: none !important; } }

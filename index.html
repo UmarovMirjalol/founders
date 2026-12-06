@@ -115,13 +115,13 @@
 
       <nav role="navigation" aria-label="Main Navigation">
         <ul class="nav-links">
-          <li><a href="#flow">Network</a></li>
+          <li><a href="#archive">Events</a></li>
           <li><a href="#regions">12 Regions</a></li>
           <li><a href="/staff">Staff &amp; Team</a></li>
           <li><a href="#what-we-do">What We Do</a></li>
           <li><a href="#ecosystem">Ecosystem</a></li>
           <li><a href="#numbers">Numbers</a></li>
-          <li><a href="#archive">Archive</a></li>
+          
         </ul>
       </nav>
 
@@ -149,13 +149,13 @@
   <!-- Mobile Drawer -->
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
     <ul class="mobile-nav-links">
-      <li><a href="#flow">Network</a></li>
+      <li><a href="#archive">Events</a></li>
       <li><a href="#regions">12 Regions</a></li>
       <li><a href="/staff" style="color: var(--accent-primary); font-weight: 700;">Staff &amp; Team &rarr;</a></li>
       <li><a href="#what-we-do">What We Do</a></li>
       <li><a href="#ecosystem">Ecosystem</a></li>
       <li><a href="#numbers">Numbers</a></li>
-      <li><a href="#archive">Archive</a></li>
+      
       <li><a href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer" style="color: #2AABEE; display: inline-flex; align-items: center; gap: 0.5rem;">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
           <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
@@ -172,132 +172,94 @@
 
     <!-- 1. HERO -->
     <section class="hero-section" id="hero">
-      <div class="container">
-        <div class="hero-content">
-
-          <div class="hero-tag">
-            <span class="fc-label">FC / 01 — COMMUNITY</span>
-            <br>
-            <span class="mono-tag signal">FOUNDERS COMMUNITY UZBEKISTAN</span>
-            <span class="mono-tag" style="margin-left: 0.75rem; color: var(--accent-primary);">• GREW TEAM TO 100+ ACROSS 12 REGIONS</span>
-            <span class="mono-tag" style="margin-left: 0.75rem; color: var(--text-secondary);">• ACCELERATOR: 120 TO MVP, 50 TO LAUNCH • 8+ PARTNERS</span>
-          </div>
-
-          <h1 class="hero-headline reveal">
-            <span class="sr-only">Founders Community Uzbekistan — </span>Building the next generation of founders across Uzbekistan.
-          </h1>
-
-          <div class="hero-stat-card reveal reveal-delay-2" id="hero-stat-card">
-            <canvas id="hero-network-canvas" class="hero-network-canvas"></canvas>
-            <div class="hero-stat-content">
-              <span class="hero-stat-number" data-counter-target="1500" data-counter-suffix="+">1,500+</span>
-              <span class="hero-stat-label">FOUNDERS CONNECTED</span>
-              <div class="hero-stat-subtext">
-                <span>Grew team to 100+</span>
-                <span>·</span>
-                <span>12 Uzbek regions</span>
-                <span>·</span>
-                <span>Accelerator: 120 to MVP, 50 to launch</span>
-                <span>·</span>
-                <span>8+ partners</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-ctas reveal reveal-delay-3">
-            <button class="btn btn-primary btn-lg trigger-join-modal" id="hero-join-cta">
-              Join the Community &rarr;
-            </button>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-headline">Founders Community Uzbekistan</h1>
+          <p class="hero-lede">1,500+ founders, students and builders in all 12 regions. We run pitch days, workshops, regional meetups and an accelerator where 120 teams built an MVP and 50 launched.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary btn-lg trigger-join-modal" id="hero-join-cta">Join the Community</button>
             <a href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg" style="display: inline-flex; align-items: center; gap: 0.5rem;" title="Join Founders Telegram Community">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
               </svg>
               Telegram @founderscommunity1
             </a>
-            <a href="#regions" class="btn btn-secondary btn-lg" style="color: var(--text-secondary);">
-              Explore the Network &darr;
-            </a>
           </div>
-
+        </div>
+        <div class="hero-photos">
+          <img class="hp-main" src="assets/gallery/community-hall-gathering.jpg" alt="Founders Community members at a regional gathering" width="1024" height="768">
+          <img src="assets/gallery/founders-stage-keynote.jpg" alt="Keynote on the Founders Community stage" width="768" height="1024" loading="lazy">
+          <img src="assets/gallery/founders-certificates.jpg" alt="Founders receiving certificates" width="1024" height="768" loading="lazy">
         </div>
       </div>
     </section>
 
-    <!-- REGIONS MARQUEE STRIP -->
-    <div class="marquee-section" aria-hidden="true">
-      <div class="marquee-track" id="marquee-track">
-        <!-- Populated by JS -->
-      </div>
-    </div>
-
-    <!-- 2. NETWORK / FLOW -->
-    <section class="flow-section" id="flow">
+    <section class="gallery-section" id="archive">
       <div class="container">
         <div class="section-head reveal">
-          <span class="fc-label">FC / 02 — NETWORK</span>
-          <h2 class="section-title">How the network connects.</h2>
+          <h2 class="section-title">Events</h2>
           <p class="section-sub">
-            From individual builders to real venture traction across Uzbekistan.
+            Pitch days, workshops and meetups we have run so far.
           </p>
         </div>
 
-        <div class="flow-track">
-          <!-- Step 1 -->
-          <div class="flow-step reveal">
-            <span class="flow-step-num">01 / STAGE</span>
-            <div class="flow-step-title">FOUNDERS</div>
-            <p class="flow-step-desc">
-              Technical builders, student creators, and ambitious operators across Uzbekistan.
-            </p>
+        <div class="chapter-head reveal">
+          <img src="assets/uz-flag.svg" alt="Flag of Uzbekistan" class="chapter-flag" width="56" height="28">
+          <div>
+            
+            <h3 class="chapter-title">Uzbekistan Chapter</h3>
           </div>
+        </div>
 
-          <!-- Step 2 -->
-          <div class="flow-step reveal reveal-delay-1">
-            <span class="flow-step-num">02 / STAGE</span>
-            <div class="flow-step-title">COMMUNITY</div>
-            <p class="flow-step-desc">
-              A high-trust, decentralized ecosystem outside isolated building.
-            </p>
+        <div class="gallery-filter-bar" id="gallery-filter-bar">
+          <button class="filter-pill active" data-gallery-filter="all">All Gatherings</button>
+          <button class="filter-pill" data-gallery-filter="Pitch Events">Pitch Events</button>
+          <button class="filter-pill" data-gallery-filter="Founder Talks">Founder Talks</button>
+          <button class="filter-pill" data-gallery-filter="Regional Events">Regional Events</button>
+          <button class="filter-pill" data-gallery-filter="Community">Meetups</button>
+          <button class="filter-pill" data-gallery-filter="Startup Programs">Workshops</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/event-yoshlar-ishlari.jpg" alt="Yoshlar Ishlari Agentligi — Accelerator Cohort Ceremony" loading="lazy">
           </div>
-
-          <!-- Step 3 -->
-          <div class="flow-step reveal reveal-delay-2">
-            <span class="flow-step-num">03 / STAGE</span>
-            <div class="flow-step-title">CONNECTIONS</div>
-            <p class="flow-step-desc">
-              Direct introductions to vetted co-founders, experienced mentors, and peers.
-            </p>
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/event-founders-stage.png" alt="Founders Community Regional Gathering" loading="lazy">
           </div>
-
-          <!-- Step 4 -->
-          <div class="flow-step reveal reveal-delay-3">
-            <span class="flow-step-num">04 / STAGE</span>
-            <div class="flow-step-title">OPPORTUNITIES</div>
-            <p class="flow-step-desc">
-              Regional pitch days, builder cohorts, grant calls, and ecosystem pilots.
-            </p>
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/event-hkust-wall.png" alt="Founders at HKUST Innovation Wall" loading="lazy">
           </div>
-
-          <!-- Step 5 -->
-          <div class="flow-step reveal reveal-delay-4">
-            <span class="flow-step-num">05 / STAGE</span>
-            <div class="flow-step-title">GROWTH</div>
-            <p class="flow-step-desc">
-              Real ventures launched, capital secured, and cross-border expansion.
-            </p>
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/event-never-walk-alone.png" alt="You Will Never Walk Alone — 100+ Team Session" loading="lazy">
+          </div>
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/founders-stage-keynote.jpg" alt="Founders Community Stage Keynote" loading="lazy">
+          </div>
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/silk-road-forum.jpg" alt="Silk Road Finance & Technology Forum" loading="lazy">
+          </div>
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/easydmarc-tech-workshop.jpg" alt="EasyDMARC Engineering & Architecture Session" loading="lazy">
+          </div>
+          <div class="gallery-item reveal">
+            <img src="assets/gallery/virtual-founders-meet.jpg" alt="Decentralized Founders Regional Call" loading="lazy">
           </div>
         </div>
       </div>
     </section>
+
+
+    <!-- 2. NETWORK / FLOW -->
+    
 
     <!-- 3. 12 REGIONS -->
     <section class="regions-section" id="regions">
       <div class="container">
         <div class="section-head reveal">
-          <span class="fc-label">FC / 03 — REGIONS</span>
-          <h2 class="section-title">12 Regions &bull; 1,500+ Founders</h2>
+          <h2 class="section-title">12 regions</h2>
           <p class="section-sub">
-            Talent is everywhere across Uzbekistan. Not only in Tashkent.
+            Every region has its own chapter lead and local events. Pick a region to see its hubs.
           </p>
         </div>
 
@@ -331,16 +293,11 @@
     <section class="what-section" id="what-we-do">
       <div class="container">
         <div class="section-head reveal">
-          <span class="fc-label">FC / 04 — PILLARS</span>
-          <h2 class="section-title">What we do.</h2>
-          <p class="section-sub">
-            Four core pillars designed to eliminate bottlenecks for early-stage builders.
-          </p>
+          <h2 class="section-title">What we do</h2>
         </div>
 
         <div class="pillars-grid">
           <div class="pillar-item reveal">
-            <span class="pillar-num">01 / CONNECT</span>
             <div class="pillar-title">Connect</div>
             <p class="pillar-desc">
               Connect founders across all 12 regions, technical disciplines, and backgrounds.
@@ -348,7 +305,6 @@
           </div>
 
           <div class="pillar-item reveal reveal-delay-1">
-            <span class="pillar-num">02 / BUILD</span>
             <div class="pillar-title">Build</div>
             <p class="pillar-desc">
               Accelerator cohorts taking 120 teams to MVP and 50 to launch with deep technical validation.
@@ -356,7 +312,6 @@
           </div>
 
           <div class="pillar-item reveal reveal-delay-2">
-            <span class="pillar-num">03 / LEARN</span>
             <div class="pillar-title">Learn</div>
             <p class="pillar-desc">
               Share direct operator knowledge through pitch days, mentors, and masterclasses.
@@ -364,7 +319,6 @@
           </div>
 
           <div class="pillar-item reveal reveal-delay-3">
-            <span class="pillar-num">04 / GROW</span>
             <div class="pillar-title">Grow</div>
             <p class="pillar-desc">
               Help founders access the early-stage capital, pilot partners, and people they need.
@@ -378,10 +332,9 @@
     <section class="ecosystem-section" id="ecosystem">
       <div class="container">
         <div class="section-head reveal">
-          <span class="fc-label">FC / 05 — ECOSYSTEM</span>
-          <h2 class="section-title">8+ Ecosystem Partners.</h2>
+          <h2 class="section-title">Partners</h2>
           <p class="section-sub">
-            Collaborating with active venture funds, tech hubs, and accelerators.
+            Funds, tech parks and programs we work with.
           </p>
         </div>
 
@@ -433,40 +386,36 @@
     <section class="numbers-section" id="numbers">
       <div class="container">
         <div class="section-head reveal">
-          <span class="fc-label fc-label-dark">FC / 06 — NUMBERS</span>
-          <h2 class="section-title" style="color: #FFFFFF;">Community numbers.</h2>
-          <p class="section-sub" style="color: var(--text-inverted-muted);">
-            Real network scale across Uzbekistan and Central Asia.
-          </p>
+          <h2 class="section-title" style="color: #FFFFFF;">In numbers</h2>
         </div>
 
         <div class="numbers-grid">
           <div class="number-item reveal">
-            <div class="number-val" data-counter-target="1500" data-counter-suffix="+">1,500+</div>
+            <div class="number-val">1,500+</div>
             <div class="number-label">Founders connected</div>
             <div class="number-sub">Reached in 12 Uzbek regions</div>
           </div>
 
           <div class="number-item reveal reveal-delay-1">
-            <div class="number-val" data-counter-target="100" data-counter-suffix="+">100+</div>
+            <div class="number-val">100+</div>
             <div class="number-label">Team members</div>
             <div class="number-sub">Grew team nationwide</div>
           </div>
 
           <div class="number-item reveal reveal-delay-2">
-            <div class="number-val" data-counter-target="120" data-counter-suffix="">120</div>
+            <div class="number-val">120</div>
             <div class="number-label">Teams to MVP</div>
             <div class="number-sub">Accelerator cohort</div>
           </div>
 
           <div class="number-item reveal reveal-delay-3">
-            <div class="number-val" data-counter-target="50" data-counter-suffix="">50</div>
+            <div class="number-val">50</div>
             <div class="number-label">To launch</div>
             <div class="number-sub">Startups actively launched</div>
           </div>
 
           <div class="number-item reveal reveal-delay-4">
-            <div class="number-val" data-counter-target="8" data-counter-suffix="+">8+</div>
+            <div class="number-val">8+</div>
             <div class="number-label">Ecosystem partners</div>
             <div class="number-sub">incl. Silk Road Forum (6K+)</div>
           </div>
@@ -475,73 +424,19 @@
     </section>
 
     <!-- 7. DOCUMENTARY ARCHIVE -->
-    <section class="gallery-section" id="archive">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="fc-label">FC / 07 — ARCHIVE</span>
-          <h2 class="section-title">Real gatherings, real founders.</h2>
-          <p class="section-sub">
-            Photographs from pitch days, founder talks, and community gatherings across Uzbekistan.
-          </p>
-        </div>
 
-        <div class="chapter-head reveal">
-          <img src="assets/uz-flag.svg" alt="Flag of Uzbekistan" class="chapter-flag" width="56" height="28">
-          <div>
-            <span class="chapter-kicker">Chapter 01</span>
-            <h3 class="chapter-title">Uzbekistan Chapter</h3>
-          </div>
-        </div>
-
-        <div class="gallery-filter-bar" id="gallery-filter-bar">
-          <button class="filter-pill active" data-gallery-filter="all">All Gatherings</button>
-          <button class="filter-pill" data-gallery-filter="Pitch Events">Pitch Events</button>
-          <button class="filter-pill" data-gallery-filter="Founder Talks">Founder Talks</button>
-          <button class="filter-pill" data-gallery-filter="Regional Events">Regional Events</button>
-          <button class="filter-pill" data-gallery-filter="Community">Meetups</button>
-          <button class="filter-pill" data-gallery-filter="Startup Programs">Workshops</button>
-        </div>
-
-        <div class="gallery-grid" id="gallery-grid">
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/event-yoshlar-ishlari.jpg" alt="Yoshlar Ishlari Agentligi — Accelerator Cohort Ceremony" loading="lazy">
-          </div>
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/event-founders-stage.png" alt="Founders Community Regional Gathering" loading="lazy">
-          </div>
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/event-hkust-wall.png" alt="Founders at HKUST Innovation Wall" loading="lazy">
-          </div>
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/event-never-walk-alone.png" alt="You Will Never Walk Alone — 100+ Team Session" loading="lazy">
-          </div>
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/founders-stage-keynote.jpg" alt="Founders Community Stage Keynote" loading="lazy">
-          </div>
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/silk-road-forum.jpg" alt="Silk Road Finance & Technology Forum" loading="lazy">
-          </div>
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/easydmarc-tech-workshop.jpg" alt="EasyDMARC Engineering & Architecture Session" loading="lazy">
-          </div>
-          <div class="gallery-item reveal">
-            <img src="assets/gallery/virtual-founders-meet.jpg" alt="Decentralized Founders Regional Call" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- 8. FINAL CTA -->
     <section class="cta-section" id="join">
       <div class="container">
         <div class="cta-wrap">
-          <span class="mono-tag signal">GET CONNECTED</span>
+          
           <h2 class="cta-quote reveal">
-            "Your next connection could change what you build."
+            Join the community
           </h2>
           <div class="reveal reveal-delay-2">
             <button class="btn btn-primary btn-lg trigger-join-modal">
-              Join Founders Community &rarr;
+              Join Founders Community
             </button>
           </div>
         </div>
@@ -556,51 +451,7 @@
 
       <div class="footer-wordmark">
         <img src="assets/founders-logo.png" alt="Founders Community" class="footer-logo-img">
-        <span class="footer-wordmark-sub">Community</span>
-      </div>
-
-      <div class="footer-stats-bar">
-        <div class="footer-stat">
-          <span class="footer-stat-val">1,500+</span>
-          <span class="footer-stat-label">Founders</span>
-        </div>
-        <div class="footer-stat-sep"></div>
-        <div class="footer-stat">
-          <span class="footer-stat-val">100+</span>
-          <span class="footer-stat-label">Team</span>
-        </div>
-        <div class="footer-stat-sep"></div>
-        <div class="footer-stat">
-          <span class="footer-stat-val">12</span>
-          <span class="footer-stat-label">Regions</span>
-        </div>
-        <div class="footer-stat-sep"></div>
-        <div class="footer-stat">
-          <span class="footer-stat-val">120</span>
-          <span class="footer-stat-label">Teams to MVP</span>
-        </div>
-        <div class="footer-stat-sep"></div>
-        <div class="footer-stat">
-          <span class="footer-stat-val">50</span>
-          <span class="footer-stat-label">To Launch</span>
-        </div>
-        <div class="footer-stat-sep"></div>
-        <div class="footer-stat">
-          <span class="footer-stat-val">8+</span>
-          <span class="footer-stat-label">Partners</span>
-        </div>
-      </div>
-
-      <div class="footer-cta-row">
-        <button class="btn btn-primary btn-lg trigger-join-modal">
-          Join the Community &rarr;
-        </button>
-        <a href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg" style="display: inline-flex; align-items: center; gap: 0.5rem;" title="Join Founders Telegram Community">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
-          </svg>
-          Telegram @founderscommunity1
-        </a>
+        
       </div>
 
       <div class="footer-divider"></div>
