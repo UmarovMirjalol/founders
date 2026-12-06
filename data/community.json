@@ -778,6 +778,15 @@
   ],
   "photos": [
     {
+      "id": "photo-event-new-07",
+      "title": "",
+      "category": "Community",
+      "location": "",
+      "date": "",
+      "image": "assets/gallery/uzcombinator-group.jpg",
+      "caption": ""
+    },
+    {
       "id": "photo-event-new-01",
       "title": "",
       "category": "Founder Talks",
