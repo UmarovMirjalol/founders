@@ -91,7 +91,7 @@
     rel="stylesheet">
 
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="stylesheet" href="/styles/main.css?v=7.0">
+  <link rel="stylesheet" href="/styles/main.css?v=7.1">
 </head>
 
 <body>
@@ -582,85 +582,8 @@
   </footer>
 
   <!-- JOIN MODAL -->
-  <div class="modal-overlay" id="join-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="join-modal-title">
-    <div class="modal-card">
-      <div class="modal-header">
-        <div>
-          <h3 id="join-modal-title" style="font-size: 1.25rem; font-weight: 700; margin-top: 0.25rem;">
-            Join Founders Community or Staff Team
-          </h3>
-        </div>
-        <button class="modal-close" id="join-close-btn" aria-label="Close modal">&times;</button>
-      </div>
 
-      <div class="modal-body">
-        <div style="background: rgba(42, 171, 238, 0.08); border: 1px solid rgba(42, 171, 238, 0.25); border-radius: var(--radius-sm); padding: 0.875rem 1rem; margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;">
-          <div style="font-size: 0.8125rem; color: var(--text-main);">
-            <strong>Fastest way to join:</strong> connect via our official Telegram channel.
-          </div>
-          <a href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="background: #2AABEE; color: #FFFFFF; font-weight: 600; white-space: nowrap; flex-shrink: 0; padding: 0.4rem 0.75rem; font-size: 0.75rem;">
-            Open Telegram &rarr;
-          </a>
-        </div>
-
-        <form class="join-form" id="join-form">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="join-name" class="form-label">Full Name *</label>
-              <input type="text" id="join-name" class="form-input" placeholder="e.g. Jasur Aliyev" required>
-            </div>
-            <div class="form-group">
-              <label for="join-telegram" class="form-label">Telegram Handle *</label>
-              <input type="text" id="join-telegram" class="form-input" placeholder="@yourhandle" required>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="join-role" class="form-label">Interest / Role *</label>
-              <select id="join-role" class="form-select" required>
-                <option value="">Select your interest...</option>
-                <option value="staff">Join Staff / Regional Chapter Lead</option>
-                <option value="founder">Startup Founder / Builder</option>
-                <option value="student">Student / Campus Ambassador</option>
-                <option value="mentor">Operator / Technical Mentor</option>
-                <option value="partner">Investor / Ecosystem Partner</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="join-region" class="form-label">Your Region *</label>
-              <select id="join-region" class="form-select" required>
-                <option value="">Select region...</option>
-                <option value="Tashkent City">Tashkent City</option>
-                <option value="Samarkand">Samarkand</option>
-                <option value="Fergana">Fergana</option>
-                <option value="Andijan">Andijan</option>
-                <option value="Namangan">Namangan</option>
-                <option value="Bukhara">Bukhara</option>
-                <option value="Navoi">Navoi</option>
-                <option value="Khorezm">Khorezm</option>
-                <option value="Karakalpakstan">Karakalpakstan</option>
-                <option value="Kashkadarya">Kashkadarya</option>
-                <option value="Jizzakh">Jizzakh</option>
-                <option value="Surkhandarya">Surkhandarya</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="join-project" class="form-label">What are you building or how would you like to contribute?</label>
-            <input type="text" id="join-project" class="form-input" placeholder="e.g. Lead regional pitch days in Samarkand, or building an agritech MVP">
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
-            Submit Application &rarr;
-          </button>
-        </form>
-      </div>
-    </div>
-  </div>
-
-  <script type="module" src="/js/app.js?v=7.0"></script>
+  <script type="module" src="/js/app.js?v=7.1"></script>
   <script>
     // Regional staff filter logic
     document.addEventListener('DOMContentLoaded', () => {

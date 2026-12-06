@@ -15,50 +15,12 @@
       "source": "/team",
       "destination": "/staff",
       "permanent": true
-    },
-    {
-      "source": "/data/founders.db",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/data/:file(.*\\.db.*)",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/server.py",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/check_db.py",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/render.yaml",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/api/index.py",
-      "destination": "/",
-      "permanent": false
     }
   ],
   "rewrites": [
     {
       "source": "/staff",
       "destination": "/staff.html"
-    },
-    {
-      "source": "/admin",
-      "destination": "/admin.html"
-    },
-    {
-      "source": "/api/(.*)",
-      "destination": "/api/index.py"
     }
   ],
   "headers": [

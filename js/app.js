@@ -302,79 +302,13 @@ class App {
      07. Application Intake Modal
      -------------------------------------------------------------------------- */
   initJoinModal() {
-    const overlay = document.getElementById('join-modal-overlay');
-    const closeBtn = document.getElementById('join-close-btn');
-    const form = document.getElementById('join-form');
-    const allTriggers = document.querySelectorAll('.trigger-join-modal');
-
-    const closeModal = () => {
-      if (overlay) {
-        overlay.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-    };
-
-    this.openJoinModal = () => {
-      if (overlay) {
-        overlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-    };
-
-    allTriggers.forEach(btn => {
+    // No backend: every "Join" button opens the community Telegram.
+    document.querySelectorAll('.trigger-join-modal').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
-        this.openJoinModal();
+        window.open('https://t.me/founderscommunity1', '_blank', 'noopener');
       });
     });
-
-    if (closeBtn) {
-      closeBtn.addEventListener('click', closeModal);
-    }
-
-    if (overlay) {
-      overlay.addEventListener('click', (e) => {
-        if (e.target === overlay) closeModal();
-      });
-    }
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && overlay && overlay.classList.contains('active')) {
-        closeModal();
-      }
-    });
-
-    if (form) {
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const submitBtn = form.querySelector('button[type="submit"]');
-        const originalText = submitBtn.textContent;
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Submitting...';
-
-        const val = (id) => (document.getElementById(id)?.value || '').trim();
-        const payload = {
-          name: val('join-name'), email: val('join-email'), telegram: val('join-telegram'),
-          role: val('join-role'), location: val('join-location'), startup: val('join-startup'), notes: val('join-notes')
-        };
-        fetch('/api/apply', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
-          .then((r) => {
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            form.reset();
-            closeModal();
-            alert('Thank you! Your application was sent. We will reach out on Telegram or email.');
-          })
-          .catch(() => {
-            if (confirm('Sorry, we could not send your application right now. Open our Telegram to message us directly?')) {
-              window.open('https://t.me/founderscommunity1', '_blank', 'noopener');
-            }
-          })
-          .finally(() => {
-            submitBtn.disabled = false;
-            submitBtn.textContent = originalText;
-          });
-      });
-    }
   }
 
   /* --------------------------------------------------------------------------
