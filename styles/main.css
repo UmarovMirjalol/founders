@@ -2100,3 +2100,6 @@ button {
 .footer-copy { color: var(--text-tertiary); }
 .footer-divider { background: var(--border-regular); }
 .footer-wordmark { margin-bottom: 2rem; }
+
+/* Photos only, no captions */
+.gallery-lightbox-details { display: none !important; }

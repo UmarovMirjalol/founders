@@ -252,10 +252,10 @@ class App {
       const caption = document.getElementById('gallery-lightbox-caption');
 
       img.src = photo.image;
-      img.alt = photo.title;
+      img.alt = 'Founders Community event';
       cat.textContent = photo.category || 'Archive';
       title.textContent = photo.title;
-      meta.textContent = `${photo.location || ''} · ${photo.date || ''}`;
+      meta.textContent = [photo.location, photo.date].filter(Boolean).join(' · ');
       caption.textContent = photo.caption || '';
 
       lightbox.classList.add('active');
@@ -278,7 +278,7 @@ class App {
         const item = document.createElement('div');
         item.className = 'gallery-item';
         item.innerHTML = `
-          <img src="${photo.image}" alt="${photo.title}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80'">
+          <img src="${photo.image}" alt="Founders Community event" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80'">
         `;
         item.addEventListener('click', () => openPhotoModal(photo));
         grid.appendChild(item);

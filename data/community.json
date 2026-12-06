@@ -778,6 +778,60 @@
   ],
   "photos": [
     {
+      "id": "photo-event-new-01",
+      "title": "",
+      "category": "Founder Talks",
+      "location": "",
+      "date": "",
+      "image": "assets/gallery/founder-talk-audience.jpg",
+      "caption": ""
+    },
+    {
+      "id": "photo-event-new-02",
+      "title": "",
+      "category": "Community",
+      "location": "",
+      "date": "",
+      "image": "assets/gallery/community-team-photo.jpg",
+      "caption": ""
+    },
+    {
+      "id": "photo-event-new-03",
+      "title": "",
+      "category": "Startup Programs",
+      "location": "",
+      "date": "",
+      "image": "assets/gallery/best-startup-certificates.jpg",
+      "caption": ""
+    },
+    {
+      "id": "photo-event-new-04",
+      "title": "",
+      "category": "Regional Events",
+      "location": "",
+      "date": "",
+      "image": "assets/gallery/fergana-regional-session.jpg",
+      "caption": ""
+    },
+    {
+      "id": "photo-event-new-05",
+      "title": "",
+      "category": "Community",
+      "location": "",
+      "date": "",
+      "image": "assets/gallery/mutolaa-besh-tashabbus.jpg",
+      "caption": ""
+    },
+    {
+      "id": "photo-event-new-06",
+      "title": "",
+      "category": "Founder Talks",
+      "location": "",
+      "date": "",
+      "image": "assets/gallery/discussion-circle.jpg",
+      "caption": ""
+    },
+    {
       "id": "photo-event-01",
       "title": "Yoshlar Ishlari Agentligi — Accelerator Cohort Ceremony",
       "category": "Startup Programs",
