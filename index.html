@@ -107,8 +107,7 @@
   <header class="header" role="banner">
     <div class="container nav-inner">
       <a href="#hero" class="brand-link" aria-label="Founders Community">
-        <img src="assets/fc-mark.svg" alt="" class="brand-mark" width="28" height="28">
-        <span class="brand-name">Founders</span>
+        <span class="wordmark" aria-label="founders">f<svg class="wm-star" viewBox="0 0 100 100" aria-hidden="true"><use href="assets/fc-mark.svg#m"/></svg>unders</span>
         <span class="brand-subtitle-nav">Uzbekistan</span>
       </a>
 
@@ -118,7 +117,7 @@
           <li><a href="#regions">12 Regions</a></li>
           <li><a href="/staff">Staff &amp; Team</a></li>
           <li><a href="#what-we-do">What We Do</a></li>
-          <li><a href="#ecosystem">Ecosystem</a></li>
+          <li><a href="#ecosystem">Partners</a></li>
           
           
         </ul>
@@ -152,7 +151,7 @@
       <li><a href="#regions">12 Regions</a></li>
       <li><a href="/staff" style="color: var(--accent-primary); font-weight: 700;">Staff &amp; Team &rarr;</a></li>
       <li><a href="#what-we-do">What We Do</a></li>
-      <li><a href="#ecosystem">Ecosystem</a></li>
+      <li><a href="#ecosystem">Partners</a></li>
       
       
       <li><a href="https://t.me/founderscommunity1" target="_blank" rel="noopener noreferrer" style="color: #2AABEE; display: inline-flex; align-items: center; gap: 0.5rem;">
@@ -303,12 +302,10 @@
 
     <!-- 4. WHAT WE DO -->
     <section class="what-section" id="what-we-do">
-      <div class="container">
-        <div class="section-head reveal">
+      <div class="container what-split">
+        <div>
           <h2 class="section-title">What we do</h2>
-        </div>
-
-        <div class="pillars-grid">
+          <div class="pillars-grid">
           <div class="pillar-item reveal">
             <div class="pillar-title">Connect</div>
             <p class="pillar-desc">
@@ -337,20 +334,10 @@
             </p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- 5. ECOSYSTEM -->
-    <section class="ecosystem-section" id="ecosystem">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title">Partners</h2>
-          <p class="section-sub">
-            Funds, tech parks and programs we work with.
-          </p>
         </div>
-
-        <div class="partners-grid" id="partners-wall">
+        <div id="ecosystem">
+          <h2 class="section-title">Partners</h2>
+          <div class="partners-grid" id="partners-wall">
           <a class="partner-card reveal" href="https://yoshlarventures.uz" target="_blank" rel="noopener noreferrer" aria-label="Yoshlar Ventures">
             <img src="assets/yoshlar-ventures.png" alt="Yoshlar Ventures" class="partner-logo-img" onerror="this.style.display='none';">
             <span class="partner-name">Yoshlar Ventures</span>
@@ -391,8 +378,12 @@
             <span class="partner-role">Flagship Event Partner</span>
           </a>
         </div>
+        </div>
       </div>
     </section>
+
+    <!-- 5. ECOSYSTEM -->
+
 
     <!-- 6. COMMUNITY NUMBERS -->
 
@@ -423,7 +414,7 @@
     <div class="container">
 
       <div class="footer-wordmark">
-        <img src="assets/fc-mark.svg" alt="" class="footer-mark" width="44" height="44"><span class="footer-name">Founders Community</span>
+        <span class="wordmark wordmark-lg" aria-label="founders">f<svg class="wm-star" viewBox="0 0 100 100" aria-hidden="true"><use href="assets/fc-mark.svg#m"/></svg>unders</span>
         
       </div>
 
@@ -448,7 +439,7 @@
     <div class="modal-container">
       <div class="modal-header">
         <div>
-          <span class="mono-tag signal">MEMBERSHIP INTAKE</span>
+          
           <h3 id="join-modal-title" style="font-size: 1.25rem; font-weight: 700; margin-top: 0.25rem;">
             Join Founders Community
           </h3>

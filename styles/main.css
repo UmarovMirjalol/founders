@@ -2061,11 +2061,42 @@ button {
 .cta-text { font-size: 1.0625rem; line-height: 1.6; color: var(--text-secondary); max-width: 32rem; margin: 0 0 1.5rem; }
 @media (max-width: 700px) { .cta-split { grid-template-columns: minmax(0, 1fr); } }
 
-/* New logo: tile-star mark + wordmark */
-.brand-link { display: inline-flex; align-items: center; gap: 0.5rem; }
-.brand-mark { width: 28px; height: 28px; display: block; flex-shrink: 0; }
-.brand-name { font-size: 1.125rem; font-weight: 700; letter-spacing: -0.02em; color: var(--text-main); }
-.brand-subtitle-nav { padding-left: 0.5rem; border-left: 1px solid var(--border-regular); margin-left: 0.125rem; }
-.footer-wordmark { display: flex; align-items: center; gap: 0.75rem; }
-.footer-mark { width: 44px; height: 44px; display: block; }
-.footer-name { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.03em; color: #fff; }
+/* Logo: "founders" wordmark with the tile star as the o */
+.brand-link { display: inline-flex; align-items: center; gap: 0.6rem; }
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: var(--text-main);
+}
+.wm-star { width: 0.86em; height: 0.86em; margin: 0.06em 0.02em 0; flex-shrink: 0; }
+.wordmark-lg { font-size: clamp(2.25rem, 5vw, 3.25rem); color: var(--text-main); }
+.brand-subtitle-nav { padding-left: 0.6rem; border-left: 1px solid var(--border-regular); }
+
+/* What we do + Partners in one band */
+.what-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+.what-split .section-title { font-size: clamp(1.5rem, 2.6vw, 2rem); margin: 0 0 1.25rem; }
+.what-split .pillars-grid { display: block; border: 0; }
+.what-split .pillar-item { padding: 1rem 0; border: 0; border-top: 1px solid var(--border-subtle); }
+.what-split .pillar-title { font-size: 1.0625rem; font-weight: 700; margin-bottom: 0.25rem; }
+.what-split .pillar-desc { margin: 0; color: var(--text-secondary); }
+.what-split .partners-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 0.5rem; }
+.what-split .partner-card { padding: 0.9rem 1rem; min-height: 0; align-items: flex-start; text-align: left; }
+.what-split .partner-logo-img { display: none; }
+@media (max-width: 800px) { .what-split { grid-template-columns: minmax(0, 1fr); } }
+
+/* Light footer */
+.footer { background: #F5F5F4; color: var(--text-main); border-top: 1px solid var(--border-subtle); }
+.footer a, .footer-links a { color: var(--text-secondary); }
+.footer a:hover, .footer-links a:hover { color: var(--orange); }
+.footer-copy { color: var(--text-tertiary); }
+.footer-divider { background: var(--border-regular); }
+.footer-wordmark { margin-bottom: 2rem; }
