@@ -279,13 +279,6 @@ class App {
         item.className = 'gallery-item';
         item.innerHTML = `
           <img src="${photo.image}" alt="${photo.title}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80'">
-          <div class="gallery-overlay">
-            <div class="gallery-overlay-cat">${photo.category}</div>
-            <div class="gallery-overlay-title">${photo.title}</div>
-            <div style="font-family: var(--font-mono); font-size: 0.625rem; color: rgba(251,251,250,0.55); margin-top: 0.3rem; letter-spacing: 0.04em;">
-              ${photo.location} · ${photo.date}
-            </div>
-          </div>
         `;
         item.addEventListener('click', () => openPhotoModal(photo));
         grid.appendChild(item);
