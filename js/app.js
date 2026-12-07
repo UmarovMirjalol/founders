@@ -4,7 +4,7 @@
  * Application Orchestrator
  */
 
-import { RegionalMap } from './map.js';
+import { RegionalMap } from './map.js?v=7.4';
 import { HeroNetwork } from './network.js';
 
 class App {

@@ -211,31 +211,14 @@ export class RegionalMap {
     const r = this.activeRegion;
 
     this.drawer.innerHTML = `
-      <div style="display: flex; justify-content: space-between; align-items: center;">
-        <span class="mono-tag signal">${r.category}</span>
-        <span style="font-family: var(--font-mono); font-size: 0.6875rem; color: var(--text-tertiary);">REGION // ${r.id.toUpperCase()}</span>
+      <span class="region-cat">${r.category}</span>
+      <h4 class="region-name">${r.name}</h4>
+      <div class="region-figs">
+        <div><strong>${r.foundersCount}+</strong><span>founders</span></div>
+        <div><strong>${r.startupsCount}</strong><span>active startups</span></div>
       </div>
-
-      <h4 class="region-name" style="margin-top: 0.25rem;">${r.name}</h4>
-
-      <div class="region-stats">
-        <span><strong>${r.foundersCount}+</strong> Founders Connected</span>
-        <span>&bull;</span>
-        <span><strong>${r.startupsCount}</strong> Active Startups</span>
-      </div>
-
-      <p class="region-desc">
-        ${r.description}
-      </p>
-
-      <div>
-        <div style="font-family: var(--font-mono); font-size: 0.6875rem; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 0.35rem;">
-          Verified Innovation Hubs:
-        </div>
-        <div style="display: flex; gap: 0.375rem; flex-wrap: wrap;">
-          ${r.hubs.map(hub => `<span style="display: inline-block; font-family: var(--font-mono); font-size: 0.6875rem; padding: 0.25rem 0.5rem; background: rgba(255, 255, 255, 0.08); border-radius: 4px; color: #FFFFFF;">${hub}</span>`).join('')}
-        </div>
-      </div>
+      <p class="region-desc">${r.description}</p>
+      ${r.hubs && r.hubs.length ? `<div class="region-hubs">${r.hubs.map(h => `<span>${h}</span>`).join('')}</div>` : ''}
     `;
   }
 }

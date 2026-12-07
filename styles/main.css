@@ -2154,3 +2154,21 @@ button {
 
 .gallery-more { display: block; margin: 1.5rem auto 0; }
 .gallery-more[hidden] { display: none; }
+
+/* Region card: light, plain labels */
+.active-region-card {
+  background: #fff;
+  color: var(--text-main);
+  border: 1px solid var(--border-regular);
+  border-top: 3px solid var(--orange);
+  border-radius: 10px;
+  padding: 1.25rem 1.25rem 1.4rem;
+}
+.region-cat { font-size: 0.875rem; font-weight: 500; color: var(--orange); }
+.active-region-card .region-name { font-size: 1.5rem; margin: 0.2rem 0 0.9rem; color: var(--text-main); }
+.region-figs { display: flex; gap: 2rem; margin-bottom: 0.9rem; }
+.region-figs strong { display: block; font-size: 1.75rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; color: var(--text-main); }
+.region-figs span { font-size: 0.875rem; color: var(--text-secondary); }
+.active-region-card .region-desc { font-size: 0.9375rem; color: var(--text-secondary); line-height: 1.55; margin: 0 0 0.9rem; }
+.region-hubs { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.region-hubs span { font-size: 0.8125rem; padding: 0.3rem 0.6rem; border-radius: 6px; background: var(--bg-subtle); color: var(--text-main); }
